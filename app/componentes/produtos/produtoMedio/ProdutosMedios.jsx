@@ -1,3 +1,5 @@
+import "./produtosmedios.css";
+
 export default function ProdutosMedios({ highlights, id }) {
   return (
     <article className="produto-medio" aria-labelledby={`${id}-destaque`}>
