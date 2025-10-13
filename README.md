@@ -20,6 +20,13 @@ You can start editing the page by modifying `app/page.js`. The page auto-updates
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+### Visualizando as imagens dos produtos
+
+As seções de produtos utilizam imagens locais definidas em arquivos CSS globais. Se as imagens não aparecerem no primeiro acesso,
+certifique-se de que o servidor de desenvolvimento esteja em execução (`npm run dev`) e recarregue a página após a compilação
+concluir. Em ambientes desconectados da internet, o Next.js pode exibir um aviso sobre o download da fonte Inter; isso não impede
+que as imagens dos produtos sejam carregadas corretamente.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
