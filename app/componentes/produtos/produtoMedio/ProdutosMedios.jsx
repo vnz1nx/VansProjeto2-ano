@@ -1,4 +1,18 @@
+import Image from "next/image";
+
+import sapatoImg from "./imagens/sapato.jpg";
+import skatistaImg from "./imagens/skatista.jpg";
+
+import "./produtosmedios.css";
+
+const imagensMedias = {
+  sapato: sapatoImg,
+  skatista: skatistaImg,
+};
+
 export default function ProdutosMedios({ highlights, id }) {
+  const imagem = imagensMedias[id];
+
   return (
     <article className="produto-medio" aria-labelledby={`${id}-destaque`}>
       <div className="produto-medio__conteudo">
@@ -12,11 +26,17 @@ export default function ProdutosMedios({ highlights, id }) {
           Comprar
         </button>
       </div>
-      <div
-        className={`produto-medio__imagem produto-medio__imagem--${id}`}
-        role="presentation"
-        aria-hidden="true"
-      />
+      <div className="produto-medio__imagem" role="presentation" aria-hidden="true">
+        {imagem ? (
+          <Image
+            src={imagem}
+            alt=""
+            className="produto-medio__imagem-foto"
+            sizes="(max-width: 768px) 70vw, (max-width: 1024px) 45vw, 320px"
+            priority={id === "skatista"}
+          />
+        ) : null}
+      </div>
     </article>
   );
 }
