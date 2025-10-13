@@ -9,7 +9,7 @@
   color: #ffffff;
   box-shadow: 0 25px 60px rgba(0, 0, 0, 0.2);
   height: 100%;
-  width: 50vw; /* 👈 Desktop: metade da largura da tela */
+  width: 80vw; /* 👈 Desktop: metade da largura da tela */
   min-height: 320px;
   margin: 0 auto; /* 👈 Centraliza o container no desktop */
 }
@@ -125,3 +125,4 @@
     height: 36px;
   }
 }
+
