@@ -98,4 +98,14 @@
     padding: 1.25rem 1rem;
     gap: 0.75rem;
   }
+
+  .produto-pequeno__imagem {
+    width: clamp(120px, 45%, 180px);
+  }
+}
+
+@media (max-width: 480px) {
+  .produto-pequeno {
+    padding: 1rem;
+  }
 }

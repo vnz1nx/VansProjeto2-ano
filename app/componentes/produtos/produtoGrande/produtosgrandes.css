@@ -112,11 +112,11 @@
   }
 
   .produto-destaque__carousel {
-    grid-template-columns: 1fr;
+    grid-template-columns: auto 1fr auto;
+    justify-items: center;
   }
 
   .produto-destaque__controle {
-    justify-self: center;
     width: 36px;
     height: 36px;
   }

@@ -95,3 +95,14 @@
     align-self: center;
   }
 }
+
+@media (max-width: 480px) {
+  .produto-medio {
+    padding: 1.25rem;
+    gap: 1rem;
+  }
+
+  .produto-medio__imagem {
+    min-height: 180px;
+  }
+}
