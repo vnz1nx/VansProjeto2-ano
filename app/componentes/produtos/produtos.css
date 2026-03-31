@@ -54,6 +54,16 @@
   .produtos__descricao {
     margin: 0;
   }
+
+  .produtos__grid {
+    grid-auto-rows: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .produtos {
+    padding: 0 1rem;
+  }
 }
 
 @media (min-width: 1024px) {
