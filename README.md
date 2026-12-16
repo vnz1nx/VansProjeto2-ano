@@ -4,6 +4,11 @@
 
 ![Preview de ecommerce-vans](./docs/preview.png)
 
+| Produtos em Destaque | Vitrine Responsiva & Rodapé |
+| :---: | :---: |
+| ![Produtos em Destaque](./docs/preview-2.png) | ![Vitrine Responsiva & Rodapé](./docs/preview-3.png) |
+
+
 Vitrine web de e-commerce inspirada na linha de produtos da **Vans**, desenvolvida em equipe com **Next.js 15 + React 19**.
 
 ## O que é
