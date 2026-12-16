@@ -1,5 +1,9 @@
 # E-commerce Vans — Vitrine Responsiva (Next.js)
 
+**Demo online:** [vans-projeto2-ano.vercel.app](https://vans-projeto2-ano.vercel.app)
+
+![Preview de ecommerce-vans](./docs/preview.png)
+
 Vitrine web de e-commerce inspirada na linha de produtos da **Vans**, desenvolvida em equipe com **Next.js 15 + React 19**.
 
 ## O que é
@@ -26,8 +30,8 @@ Projeto criado em equipe durante a formação técnica/acadêmica para praticar 
 ### Instalação e execução local
 ```bash
 # 1. Clonar o repositório
-git clone https://github.com/vnz1nx/ECCOMERCE-VANS.git
-cd ECCOMERCE-VANS
+git clone https://github.com/vnz1nx/ecommerce-vans.git
+cd ecommerce-vans
 
 # 2. Instalar dependências
 npm install
@@ -48,3 +52,9 @@ npm run lint
 ### Stack principal
 - **Framework:** Next.js 15, React 19, JavaScript
 - **Ícones & Estilo:** FontAwesome, CSS modularizado, Geist Font (`next/font`)
+
+## Decisões Técnicas & Aprendizados
+
+- **Componentização por escala de vitrine (`ProdutosGrandes`, `ProdutosMedios`, `ProdutosPequenos`):** dividir a loja em blocos reutilizáveis facilitou o trabalho paralelo em equipe no Git e ajustes pontuais de responsividade por seção.
+- **Assets locais + fontes otimizadas (`next/font`):** elimina dependência de URLs externas quebradas e garante carregamento consistente em telas desktop e mobile.
+- **Padronização de branch e CI:** consolidado na branch `main` com remoção de pastas duplicadas e validação automática de build via GitHub Actions.
